@@ -1,0 +1,36 @@
+# --- Python 基础忽略 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.env
+
+# --- 虚拟环境 & IDE ---
+.vscode/
+.idea/
+venv/
+env/
+.DS_Store
+
+# --- PyTorch 模型文件 (核心！一定要忽略) ---
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.bin
+*.onnx
+
+# --- 数据集 & 大文件 (一定要忽略) ---
+data/
+datasets/
+images/
+output/
+runs/
+*.zip
+*.tar
+*.gz
+*.rar
+
+# --- 操作系统文件 ---
+Thumbs.db
+Desktop.ini
